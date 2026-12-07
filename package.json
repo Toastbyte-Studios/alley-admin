@@ -20,7 +20,7 @@
     "cleanup": "npm run format && npm run lint && npm run type-check && npm test"
   },
   "dependencies": {
-    "astro": "^7.2.8"
+    "astro": "^7.4.7"
   },
   "devDependencies": {
     "@astrojs/sitemap": "^3.7.2",
